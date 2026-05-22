@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($out = Get-Content \"C:\\\\Users\\\\2472561\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-2472561-OneDrive---Cognizant-Desktop-Hackathon\\\\ab86e1ce-9605-4863-8396-0788f96ced09\\\\tasks\\\\b8c12ot1q.output\" -Raw; Write-Output \"Length: $\\($out.Length\\)\"; if \\($out.Length -gt 0\\) { Write-Output $out } else { Write-Output \"\\(empty - still running or no matches\\)\" })",
+      "PowerShell(mvn *)",
+      "PowerShell($env:Path = 'C:\\\\Users\\\\2472561\\\\.m2\\\\wrapper\\\\dists\\\\apache-maven-3.9.12-bin\\\\5nmfsn99br87k5d4ajlekdq10k\\\\apache-maven-3.9.12\\\\bin;' + $env:Path; Set-Location 'C:\\\\Users\\\\2472561\\\\OneDrive - Cognizant\\\\Desktop\\\\Hackathon\\\\backend'; cmd /c \"mvn -q -DskipTests compile 2>&1\"; Write-Output \"EXIT: $LASTEXITCODE\")",
+      "PowerShell($env:Path = 'C:\\\\Users\\\\2472561\\\\.m2\\\\wrapper\\\\dists\\\\apache-maven-3.9.12-bin\\\\5nmfsn99br87k5d4ajlekdq10k\\\\apache-maven-3.9.12\\\\bin;' + $env:Path; Set-Location 'C:\\\\Users\\\\2472561\\\\OneDrive - Cognizant\\\\Desktop\\\\Hackathon\\\\backend'; cmd /c \"mvn -q test -Dtest=InrFormatterTest 2>&1\"; Write-Output \"EXIT: $LASTEXITCODE\")",
+      "PowerShell($env:Path = 'C:\\\\Users\\\\2472561\\\\.m2\\\\wrapper\\\\dists\\\\apache-maven-3.9.12-bin\\\\5nmfsn99br87k5d4ajlekdq10k\\\\apache-maven-3.9.12\\\\bin;' + $env:Path; Set-Location 'C:\\\\Users\\\\2472561\\\\OneDrive - Cognizant\\\\Desktop\\\\Hackathon\\\\backend'; cmd /c \"mvn -q -DskipTests spring-boot:run 2>&1\")",
+      "Read(//c/Users/2472561/AppData/Local/Temp/claude/C--Users-2472561-OneDrive---Cognizant-Desktop-Hackathon/ab86e1ce-9605-4863-8396-0788f96ced09/tasks/**)",
+      "PowerShell(Get-NetTCPConnection *)",
+      "PowerShell($env:Path = 'C:\\\\Users\\\\2472561\\\\.m2\\\\wrapper\\\\dists\\\\apache-maven-3.9.12-bin\\\\5nmfsn99br87k5d4ajlekdq10k\\\\apache-maven-3.9.12\\\\bin;' + $env:Path; Set-Location 'C:\\\\Users\\\\2472561\\\\OneDrive - Cognizant\\\\Desktop\\\\Hackathon\\\\backend'; cmd /c \"mvn -q -DskipTests spring-boot:run -Dspring-boot.run.arguments=--server.port=8081 2>&1\")",
+      "PowerShell(Invoke-RestMethod -Uri 'http://localhost:8081/api/health' -Method Get | ConvertTo-Json)",
+      "PowerShell($session = Invoke-WebRequest -Uri 'http://localhost:8081/api/session' -Method Post -SessionVariable s -ContentType 'application/json' -Body '{}'; Write-Output \"STATUS: $\\($session.StatusCode\\)\"; Write-Output \"BODY: $\\($session.Content\\)\"; Write-Output \"COOKIE: $\\($s.Cookies.GetCookies\\('http://localhost:8081'\\).Name -join ','\\)\"; $script:websession = $s)",
+      "PowerShell($ProgressPreference = 'SilentlyContinue'; $session = Invoke-WebRequest -UseBasicParsing -Uri 'http://localhost:8081/api/session' -Method Post -SessionVariable s -ContentType 'application/json' -Body '{}'; Write-Output \"STATUS: $\\($session.StatusCode\\)\"; Write-Output \"BODY: $\\($session.Content\\)\"; $cookies = $s.Cookies.GetCookies\\('http://localhost:8081'\\); foreach \\($c in $cookies\\) { Write-Output \"COOKIE: $\\($c.Name\\)=$\\($c.Value\\) HttpOnly=$\\($c.HttpOnly\\) Path=$\\($c.Path\\) Domain=$\\($c.Domain\\)\" }; $script:ws = $s; Write-Output 'ws stashed')",
+      "PowerShell($ProgressPreference = 'SilentlyContinue'; $resp = Invoke-WebRequest -UseBasicParsing -Uri 'http://localhost:8081/api/session' -Method Post -ContentType 'application/json' -Body '{}'; Write-Output \"Status: $\\($resp.StatusCode\\)\"; Write-Output \"Set-Cookie raw: $\\($resp.Headers['Set-Cookie']\\)\"; Write-Output \"Headers count: $\\($resp.Headers.Count\\)\")",
+      "Bash(netstat -ano)"
+    ]
+  }
+}

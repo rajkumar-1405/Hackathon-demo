@@ -1,0 +1,182 @@
+# =====================================================================
+# Insurance Navigator Bot — .gitignore
+# Excludes build output, dependencies, IDE files, OS junk, and secrets.
+# Anything containing API keys or PHI must never reach git history.
+# =====================================================================
+
+# ----- Java / Maven build output -----
+backend/target/
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven wrapper jar (regenerate with `mvn -N wrapper:wrapper`)
+backend/.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle (not used here but defensive)
+.gradle/
+build/
+!**/src/**/build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Java tooling
+hs_err_pid*.log
+replay_pid*.log
+*.hprof
+.flattened-pom.xml
+dependency-reduced-pom.xml
+
+# ----- Node / npm / Vite -----
+frontend/node_modules/
+node_modules/
+**/node_modules/
+
+# Vite / React build output
+frontend/dist/
+frontend/build/
+frontend/.vite/
+dist/
+build/
+.cache/
+
+# Package manager lockfile noise (keep package-lock.json itself in git)
+.npm/
+.yarn/
+.pnp.*
+yarn-error.log
+npm-debug.log
+npm-debug.log*
+yarn-debug.log*
+
+# ----- Lombok / annotation processors -----
+.apt_generated/
+.apt_generated_test/
+
+# ----- IDE / editor configs -----
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.sts4-cache/
+.recommenders/
+bin/
+
+# VS Code (keep workspace-recommended extensions if any; ignore personal prefs)
+.vscode/
+*.code-workspace
+
+# NetBeans
+nbbuild/
+nbdist/
+.nb-gradle/
+nbproject/private/
+
+# JetBrains shelf
+.shelf/
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# ----- OS files -----
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ----- Logs -----
+*.log
+logs/
+backend/logs/
+frontend/logs/
+
+# ----- Local environment / secrets — NEVER commit -----
+# Rule 3.1: ANTHROPIC_API_KEY lives only in env vars
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+*.env
+secrets.properties
+application-local.properties
+application-secrets.properties
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+credentials.json
+
+# ----- Spring Boot / devtools -----
+.spring-boot-devtools.properties
+spring-boot.log
+
+# ----- H2 — defensive: only in-memory mode is used (rule 4.5),
+# but if a file-mode DB ever leaks, never commit it (PHI risk) -----
+*.mv.db
+*.trace.db
+*.lock.db
+
+# ----- Test / coverage reports -----
+**/surefire-reports/
+**/failsafe-reports/
+**/test-results/
+coverage/
+.nyc_output/
+htmlcov/
+.coverage
+.coverage.*
+*.cover
+
+# ----- Misc -----
+# Local temp / scratch
+tmp/
+temp/
+scratch/
+*.bak
+*.tmp
+*.orig
+
+# Local cookie jars from our curl-based verification
+cookies.txt
+inb-cookies*.txt
+
+# Jetbrains HTTP Client / Postman exports with potential PHI
+.http-client.private.env.json
+*.postman_environment.json

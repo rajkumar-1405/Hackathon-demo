@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <include resource="org/springframework/boot/logging/logback/defaults.xml"/>
+
+    <!--
+      PHI safety (rule 1.1, 1.2): the appender routes records through PhiScrubbingFilter,
+      which drops any line matching the Member ID pattern or marked as PHI by code.
+      The filter is defensive belt-and-braces; agent/controller code must still avoid
+      passing PHI to loggers in the first place.
+    -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>${CONSOLE_LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+        <filter class="com.cognizant.insurancenavigator.safety.PhiScrubbingFilter"/>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+
+    <logger name="org.hibernate.SQL" level="WARN"/>
+    <logger name="org.hibernate.orm.jdbc.bind" level="WARN"/>
+    <logger name="com.cognizant.insurancenavigator" level="INFO"/>
+</configuration>

@@ -1,0 +1,155 @@
+[
+  {
+    "memberId": "MID-ACTIVE-001",
+    "planName": "Optima Secure",
+    "insurer": "HDFC Ergo",
+    "sumInsuredInr": 500000,
+    "validityStart": "<ACTIVE_START_DATE>",
+    "validityEnd": "<ACTIVE_END_DATE>",
+    "premiumInr": 14500,
+    "networkHospitalsCount": 10000,
+    "coveredCategories": ["Hospitalisation", "Day-care", "Ambulance", "Maternity"],
+    "gracePeriodDays": 30,
+    "renewalPortalUrl": "https://portal.hdfcergo.com/renew",
+    "coverage": [
+      {
+        "treatment": "Knee replacement",
+        "aliases": ["TKR", "knee surgery"],
+        "covered": true,
+        "subLimitInr": 250000,
+        "preAuthRequired": true,
+        "preAuthLeadHours": 48,
+        "waitingPeriodMonths": 24,
+        "networkOnly": false,
+        "inNetworkNote": "Cashless at network hospitals.",
+        "outOfNetworkNote": "Reimbursement after discharge."
+      },
+      {
+        "treatment": "Cataract surgery",
+        "aliases": ["cataract"],
+        "covered": true,
+        "subLimitInr": 40000,
+        "preAuthRequired": true,
+        "preAuthLeadHours": 24,
+        "waitingPeriodMonths": 24,
+        "networkOnly": false,
+        "inNetworkNote": "Cashless if pre-authorised.",
+        "outOfNetworkNote": "Submit claim within 30 days."
+      },
+      {
+        "treatment": "Maternity (normal)",
+        "aliases": ["delivery", "normal delivery"],
+        "covered": true,
+        "subLimitInr": 50000,
+        "preAuthRequired": true,
+        "preAuthLeadHours": 48,
+        "waitingPeriodMonths": 36,
+        "networkOnly": true,
+        "inNetworkNote": "Network only.",
+        "outOfNetworkNote": "Out-of-network maternity not reimbursed."
+      },
+      {
+        "treatment": "ICU stay",
+        "aliases": ["intensive care", "ICU"],
+        "covered": true,
+        "subLimitInr": null,
+        "preAuthRequired": true,
+        "preAuthLeadHours": 24,
+        "waitingPeriodMonths": 0,
+        "networkOnly": false,
+        "inNetworkNote": "Up to full sum insured.",
+        "outOfNetworkNote": "Reimbursement at network rates."
+      },
+      {
+        "treatment": "Dental",
+        "aliases": ["dental treatment"],
+        "covered": false,
+        "subLimitInr": null,
+        "preAuthRequired": false,
+        "preAuthLeadHours": null,
+        "waitingPeriodMonths": 0,
+        "networkOnly": false,
+        "inNetworkNote": "Not covered.",
+        "outOfNetworkNote": "Not covered."
+      }
+    ]
+  },
+  {
+    "memberId": "MID-NEAR-002",
+    "planName": "Family Health Optima",
+    "insurer": "Star Health",
+    "sumInsuredInr": 750000,
+    "validityStart": "<NEAR_START_DATE>",
+    "validityEnd": "<NEAR_EXPIRY_DATE>",
+    "premiumInr": 18900,
+    "networkHospitalsCount": 14000,
+    "coveredCategories": ["Hospitalisation", "Day-care", "Ambulance", "Pre/Post hospitalisation"],
+    "gracePeriodDays": 30,
+    "renewalPortalUrl": "https://www.starhealth.in/renew",
+    "coverage": [
+      {
+        "treatment": "Cardiac bypass",
+        "aliases": ["CABG", "heart bypass"],
+        "covered": true,
+        "subLimitInr": 400000,
+        "preAuthRequired": true,
+        "preAuthLeadHours": 48,
+        "waitingPeriodMonths": 24,
+        "networkOnly": false,
+        "inNetworkNote": "Cashless at network.",
+        "outOfNetworkNote": "Reimbursement within policy limit."
+      },
+      {
+        "treatment": "Hospitalisation",
+        "aliases": ["admission", "in-patient"],
+        "covered": true,
+        "subLimitInr": null,
+        "preAuthRequired": true,
+        "preAuthLeadHours": 24,
+        "waitingPeriodMonths": 0,
+        "networkOnly": false,
+        "inNetworkNote": "Cashless preferred.",
+        "outOfNetworkNote": "Reimbursement after discharge."
+      },
+      {
+        "treatment": "Ambulance",
+        "aliases": [],
+        "covered": true,
+        "subLimitInr": 2500,
+        "preAuthRequired": false,
+        "preAuthLeadHours": null,
+        "waitingPeriodMonths": 0,
+        "networkOnly": false,
+        "inNetworkNote": "Direct billing at network.",
+        "outOfNetworkNote": "Reimbursement against receipt."
+      }
+    ]
+  },
+  {
+    "memberId": "MID-EXPIRED-003",
+    "planName": "ReAssure",
+    "insurer": "Niva Bupa",
+    "sumInsuredInr": 1000000,
+    "validityStart": "<EXPIRED_START_DATE>",
+    "validityEnd": "<EXPIRED_DATE>",
+    "premiumInr": 21000,
+    "networkHospitalsCount": 9500,
+    "coveredCategories": ["Hospitalisation", "Day-care", "Restored sum insured", "Senior-care"],
+    "gracePeriodDays": 30,
+    "renewalPortalUrl": "https://www.nivabupa.com/renew",
+    "coverage": [
+      {
+        "treatment": "Diabetes management",
+        "aliases": ["diabetes"],
+        "covered": true,
+        "subLimitInr": 100000,
+        "preAuthRequired": false,
+        "preAuthLeadHours": null,
+        "waitingPeriodMonths": 36,
+        "networkOnly": false,
+        "inNetworkNote": "OPD covered.",
+        "outOfNetworkNote": "Reimbursement post-claim."
+      }
+    ]
+  }
+]
